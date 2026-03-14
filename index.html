@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bulut Depolama Nasıl Çalışır?</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Poppins",sans-serif;
+background:linear-gradient(135deg,#1d4350,#a43931);
+color:white;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:40px;
+}
+
+/* GRID */
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+padding:40px;
+}
+
+/* KART */
+
+.card{
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* DEMO ALANI */
+
+.demo{
+text-align:center;
+padding:40px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:#ffd166;
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff9f1c;
+}
+
+#sonuc{
+margin-top:20px;
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bulut Depolama Nasıl Çalışır?</h1>
+<p>Cloud Storage Sisteminin Basit Anlatımı</p>
+</header>
+
+
+<section class="container">
+
+<div class="card">
+<h2>1. Dosya Yükleme</h2>
+<p>
+Kullanıcı bir dosya yüklediğinde (örneğin fotoğraf veya belge),
+bu dosya internet üzerinden bulut sunucularına gönderilir.
+</p>
+</div>
+
+<div class="card">
+<h2>2. Sunucular</h2>
+<p>
+Bulut sistemlerinde dosyalar büyük veri merkezlerindeki
+sunucularda saklanır. Bu sunucular dünyanın farklı yerlerinde olabilir.
+</p>
+</div>
+
+<div class="card">
+<h2>3. Yedekleme</h2>
+<p>
+Dosyalar kaybolmaması için genellikle birden fazla sunucuya
+kopyalanır. Buna veri yedekleme denir.
+</p>
+</div>
+
+<div class="card">
+<h2>4. Erişim</h2>
+<p>
+Kullanıcı istediği zaman internet üzerinden dosyasına tekrar
+erişebilir. Telefon, bilgisayar veya tablet fark etmez.
+</p>
+</div>
+
+</section>
+
+
+<section class="demo">
+
+<h2>Basit Bir Bulut Simülasyonu</h2>
+<p>Butona basınca dosyanın buluta gönderildiğini gösterir.</p>
+
+<button onclick="yukle()">Dosyayı Buluta Yükle</button>
+
+<div id="sonuc"></div>
+
+</section>
+
+
+<script>
+
+function yukle(){
+
+document.getElementById("sonuc").innerHTML =
+"📁 Dosya gönderiliyor...<br><br>☁️ Sunucuya ulaştı!<br><br>✅ Dosya bulutta saklandı.";
+
+}
+
+</script>
+
+
+</body>
+</html>
